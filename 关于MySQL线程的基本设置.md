@@ -64,3 +64,10 @@ Threads_created表示创建过的线程数，如果发现Threads_created值过�
 Threads_running
 处于激活状态的线程的个数，这个一般都是远小于Threads_connected的。
 ```
+
+
+
+```
+根据线程调整thread_cache_size ： 
+set global thread_cache_size=128;
+```
