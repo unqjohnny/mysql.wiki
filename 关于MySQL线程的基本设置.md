@@ -1,5 +1,5 @@
 来源：https://www.linuxidc.com/Linux/2017-01/140052.htm
-
+```
 客户端发起连接到MySQL server，mysql server监听进程，监听到新的请求，然后mysql为其分配一个新的 thread，去处理此请求。从建立连接之开始，CPU要给它划分一定的thread stack，然后进行用户身份认证，建立上下文信息，最后请求完成，关闭连接，同时释放资源。在高并发的情况下，将给系统带来巨大的压力，不能保证性能。MySQL服务器的线程数需要在一个合理的范围之内，这样才能保证MySQL服务器健康平稳地运行。
 
 查看线程池的状态：
@@ -63,3 +63,4 @@ Threads_created表示创建过的线程数，如果发现Threads_created值过�
 
 Threads_running
 处于激活状态的线程的个数，这个一般都是远小于Threads_connected的。
+```
