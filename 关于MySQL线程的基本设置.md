@@ -70,4 +70,27 @@ Threads_running
 ```
 根据线程调整thread_cache_size ： 
 set global thread_cache_size=128;
+
+
+show variables like '%_pool_%';
+
+show variables like 'thread%';
+
+
+show global status like 'Thread%';
+
+
+show  processlist;
+
+
+show global status like "Max_used_connections";
+
+
+
+set global thread_cache_size=64;
+
+SHOW  GLOBAL VARIABLES LIKE '%conn%';
+
+
+SHOW VARIABLES LIKE 'thread_pool_size';
 ```
